@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /*/hesabim
+Disallow: /*/account
+Disallow: /*/mesajlar
+Disallow: /*/messages
+Disallow: /*/soobshcheniya
+Disallow: /*/kabinet
+
+# Sitemap: add the absolute sitemap URL here once the production domain is set.
